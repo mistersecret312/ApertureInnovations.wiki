@@ -51,3 +51,12 @@ After that, the single portal device will no longer shoot its own portals, but t
 - Unpairing
 
 Simply add the paired Portal Device in the crafting grid with no other items, the result will be the unpaired Device.
+
+# Configs
+
+While you can simply open the configs and check what they do, here's a quick rundown.
+
+- Make the portal gun only work on portal-supporting surfaces
+- Make the portal gun require FE/Energy to function
+- Change how far the portal gun can shoot
+- Configure how much FE/Energy the portal gun uses
